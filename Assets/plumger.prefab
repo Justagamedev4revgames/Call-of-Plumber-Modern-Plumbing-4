@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 182702859939267933}
   - component: {fileID: 7467527765948566280}
   - component: {fileID: -2573547305022373276}
+  - component: {fileID: 5498634728060065587}
   m_Layer: 0
   m_Name: plumger
   m_TagString: Untagged
@@ -142,3 +143,16 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &5498634728060065587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6910423798646286288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92b3108999c4b7943bd0e8e6c6b3aa00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  damage: 0
