@@ -5,8 +5,14 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Charbel/Charbel.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/RalphFolder/MainMenu.unity
+    guid: 6fabb45882fa7645daf50972a07eb02d
+  - enabled: 1
+    path: Assets/Scenes/RalphFolder/Ralph.unity
+    guid: 340da5e204130a84581828ead32117e1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
